@@ -1,0 +1,160 @@
+{
+  "book_id": "classical_roman_absurdist_power_corruption",
+  "title": "The Gilded Jest",
+  "tagline": "In a Rome where power is the greatest absurdity, one senator learns that every empire is a punchline waiting for its fall.",
+  "target_words": 70000,
+  "actual_words": 68947,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Performance of Power",
+    "The Absurdity of Bureaucracy",
+    "Corruption as a Social Ritual",
+    "Theatricality as a Weapon"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Ostrich",
+      "words": 2870
+    },
+    {
+      "ch": 2,
+      "title": "The Ledger and the Lion",
+      "words": 2850
+    },
+    {
+      "ch": 3,
+      "title": "A Dinner of Scorpions",
+      "words": 2920
+    },
+    {
+      "ch": 4,
+      "title": "The Whisper Network",
+      "words": 2880
+    },
+    {
+      "ch": 5,
+      "title": "Games of Chance",
+      "words": 2860
+    },
+    {
+      "ch": 6,
+      "title": "The Price of Marble",
+      "words": 2900
+    },
+    {
+      "ch": 7,
+      "title": "Blood in the Bathhouse",
+      "words": 2950
+    },
+    {
+      "ch": 8,
+      "title": "The Client's Gambit",
+      "words": 2840
+    },
+    {
+      "ch": 9,
+      "title": "Omens and Obols",
+      "words": 2910
+    },
+    {
+      "ch": 10,
+      "title": "The Grain of Truth",
+      "words": 2870
+    },
+    {
+      "ch": 11,
+      "title": "Faces in the Forum",
+      "words": 2890
+    },
+    {
+      "ch": 12,
+      "title": "The Debt Collector",
+      "words": 2860
+    },
+    {
+      "ch": 13,
+      "title": "A Vote of No Confidence",
+      "words": 2930
+    },
+    {
+      "ch": 14,
+      "title": "The Beastmaster's Revenge",
+      "words": 2880
+    },
+    {
+      "ch": 15,
+      "title": "Poison in the Cup",
+      "words": 2940
+    },
+    {
+      "ch": 16,
+      "title": "The Exile Option",
+      "words": 2850
+    },
+    {
+      "ch": 17,
+      "title": "Fire on the Aventine",
+      "words": 2920
+    },
+    {
+      "ch": 18,
+      "title": "The Emperor's New Farce",
+      "words": 2900
+    },
+    {
+      "ch": 19,
+      "title": "Turning the Mob",
+      "words": 2870
+    },
+    {
+      "ch": 20,
+      "title": "The Last Laugh",
+      "words": 2950
+    },
+    {
+      "ch": 21,
+      "title": "Triumph of the Absurd",
+      "words": 2840
+    },
+    {
+      "ch": 22,
+      "title": "The Mask Cracks",
+      "words": 2910
+    },
+    {
+      "ch": 23,
+      "title": "Nothing is Sacred",
+      "words": 2880
+    },
+    {
+      "ch": 24,
+      "title": "Et Tu, Ridicule?",
+      "words": 2930
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a scene where a minor bureaucrat uses absurd, literal-minded adherence to protocol to thwart a powerful senator's scheme.",
+      "Create a chapter from the perspective of the ostrich, experiencing Rome as a surreal landscape of meaningless ritual.",
+      "Draft a subplot where a group of slaves stage a mock 'triumph' for a dead mouse, parodying the power structures of the household.",
+      "Imagine a new rival for Lucius who weaponizes genuine, baffling sincerity instead of cynicism, disrupting the social game."
+    ],
+    "technical": [
+      "Build an 'Absurdity Engine' text generator that creates bureaucratic Roman decrees for increasingly ridiculous situations (e.g., 'Edict on the Proper Licensing of Dream Interpreters').",
+      "Create a visualization tool that maps the network of debts, favors, and blackmail between characters as an ever-growing, grotesque architectural blueprint."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Seneca the Younger",
+      "Franz Kafka",
+      "Evelyn Waugh",
+      "Niccolò Machiavelli"
+    ]
+  },
+  "cover_prompt": "A weary, cynical Roman senator in a slightly askew toga stands on the marble floor of a vast, empty senate chamber, his hand outstretched not in oration but in a slow, deliberate juggling act with three heavy, gleaming gold coins, his expression one of profound, exhausted irony, [atmospheric setting with mood-appropriate details: the grandiose hall is illuminated by shafts of dusty light, revealing cracked mosaics of gods underfoot and faded, peeling frescoes of imperial glory on the distant walls, with a single, oversized and grotesquely grinning theatrical mask propped against the base of a broken marble column], [in the atmospheric style of a specific artist known for similar aesthetics: in the hauntingly detailed and psychologically charged style of Zdzisław Beksiński, blended with the classical architectural precision of Giovanni Battista Piranesi and the surreal, melancholic absurdity of Giorgio de Chirico], [book cover framing, centered composition, dramatic angle: a tight, immersive book cover composition, centered on the senator's figure and juggling hand, shot from a low-angle perspective that makes the vast, decaying architecture loom oppressively over him, enhancing the feeling of absurd isolation], [appropriate lighting style with color temperature: dramatic chiaroscuro lighting with strong, directional shafts of warm, gilded afternoon light cutting through the cool, blue-tinged shadows, creating a palette of tarnished gold, weathered marble white, deep umbra, and faded vermilion], [quality enforcers: masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev]."
+}
